@@ -203,7 +203,7 @@ Dans MySQL Workbench, vérifiez que :
 - La base de données `BibliothequeDB` existe
 - Les tables sont créées (Auteurs, Livres, Usagers, Emprunts, etc.)
 
-Pour plus de détails, consultez [GUIDE_MYSQL_WORKBENCH.md](GUIDE_MYSQL_WORKBENCH.md).
+Pour plus de détails sur MySQL Workbench, consultez la documentation MySQL officielle.
 
 ## Structure du Projet
 
@@ -311,17 +311,6 @@ Pour plus de détails, consultez [GUIDE_UTILISATEUR.md](GUIDE_UTILISATEUR.md).
   - Conseils d'utilisation
   - Problèmes courants et solutions
 
-- **[GUIDE_MYSQL_WORKBENCH.md](GUIDE_MYSQL_WORKBENCH.md)** : Guide MySQL Workbench
-  - Connexion au serveur
-  - Création de la base de données
-  - Vérification des tables
-  - Dépannage
-
-- **[GUIDE_GITHUB.md](GUIDE_GITHUB.md)** : Guide pour mettre le projet sur GitHub
-  - Création d'un dépôt
-  - Commandes Git essentielles
-  - Ajout de collaborateurs
-
 ---
 
 ## Développement
@@ -383,7 +372,6 @@ Ajouter AntoineGrenier comme collaborateur sur Git (exigence du TP).
 Pour toute question ou problème :
 1. Consultez la documentation technique
 2. Vérifiez le guide utilisateur
-3. Consultez les guides MySQL Workbench
 
 ---
 
